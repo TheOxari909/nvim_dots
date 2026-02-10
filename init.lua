@@ -537,47 +537,6 @@ require('lazy').setup({
   },
   { 'windwp/nvim-autopairs', event = 'InsertEnter', config = true },
   {
-    'nvim-flutter/flutter-tools.nvim',
-    lazy = false,
-    dependencies = {
-      'nvim-lua/plenary.nvim',
-      'stevearc/dressing.nvim', -- optional for vim.ui.select
-    },
-    config = true,
-  },
-  {
-    'lommix/godot.nvim',
-    lazy = true,
-    cmd = { 'GodotDebug', 'GodotBreakAtCursor', 'GodotStep', 'GodotQuit', 'GodotContinue' },
-    opts = {
-      -- Path to your Godot executable
-      bin = 'godot-mono',
-
-      -- DAP configuration
-      dap = {
-        host = '127.0.0.1',
-        port = 6006,
-      },
-
-      -- GUI settings for console (passed to nvim_open_win)
-      gui = {
-        console_config = {
-          anchor = 'SW',
-          border = 'double',
-          col = 1,
-          height = 10,
-          relative = 'editor',
-          row = 99999,
-          style = 'minimal',
-          width = 99999,
-        },
-      },
-
-      -- Expose user commands automatically (optional)
-      expose_commands = true,
-    },
-  },
-  {
     'folke/noice.nvim',
     event = 'VeryLazy',
     opts = {
